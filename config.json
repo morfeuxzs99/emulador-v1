@@ -1,0 +1,12 @@
+{
+  "theme": "classic",
+  "scanlines": true,
+  "auto_cover": true,
+  "volume": 0.8,
+  "mute": false,
+  "shader": "",
+  "aspect_ratio": "core",
+  "active_profile": "padrao",
+  "pcsx2_path": "",
+  "pcsx2_fullscreen": false
+}
